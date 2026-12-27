@@ -129,7 +129,6 @@ for (x,y) in [(500,880),(930,900),(560,1000),(950,1000)]:
     ellipse(x,y,52,10,(210,238,248),150)
 
 # --- lighthouse tower (tapered, striped) ---
-# tower body x center 730, top y392 halfw 96, bottom y848 halfw 132
 def tower_half(y):
     return 96 + (y-392)*(132-96)/(848-392)
 stripes = [(392,486,(238,232,218)),(486,578,(206,58,52)),(578,668,(238,232,218)),
@@ -190,17 +189,14 @@ for (x0,y0,x1,y1,c) in books:
     rect(x0,y0,x0+10,y1,c)
 
 # --- penguin tiptoe on books, polishing lens ---
-# tail / feet (tiptoe: one foot up)
 ellipse(640, 318, 26, 10, (240,150,40))            # flat foot on book
 ellipse(676, 306, 22, 9, (240,150,40))             # raised tiptoe foot
-# body (black silhouette, leaning right toward lens)
-ellipse(662, 272, 46, 52, (24,28,40))
+ellipse(662, 272, 46, 52, (24,28,40))              # body silhouette
 ellipse(678, 284, 30, 40, (250,248,242))           # white belly
-# head
-circle(678, 222, 34, (24,28,40))
+circle(678, 222, 34, (24,28,40))                   # head
 ellipse(690, 232, 22, 22, (250,248,242))           # face patch
-circle(694, 222, 6, (20,20,28))                    # eye (sleepy half-lid)
-rect(686, 212, 704, 220, (24,28,40))
+circle(694, 222, 6, (20,20,28))                    # sleepy eye
+rect(686, 212, 704, 220, (24,28,40))               # half-lid
 polygon([(708,230),(734,238),(708,246)], (240,150,40))  # beak toward lens
 # nightcap
 polygon([(648,204),(702,196),(716,168),(664,182)], (64,96,168))
@@ -211,14 +207,14 @@ for (x,y) in [(674,190),(694,186)]:
 line(690, 258, 742, 262, 20, (24,28,40))
 ellipse(748, 256, 20, 15, (140,200,230))           # cloth on lens
 line(736,244,758,268,4,(90,150,190)); line(758,244,738,268,4,(90,150,190))
-# other flipper holding cocoa? (down, balancing)
+# other flipper down, balancing
 line(632, 262, 606, 304, 18, (24,28,40))
 # scarf
 rect(648, 246, 706, 260, (206,58,52))
 rect(646, 256, 664, 292, (206,58,52))
 rect(646, 282, 664, 290, (250,226,160))
 
-# cocoa mug on books edge + steam (going cold: faint steam)
+# cocoa mug on books edge + faint steam (going cold)
 rect(700, 332, 734, 362, (206,58,52))
 ellipse(717, 332, 17, 6, (110,66,40))
 ring(740, 347, 11, 6, (206,58,52))
@@ -231,12 +227,7 @@ for dx in (-8, 6):
 polygon([(592,200),(868,200),(730,96)], (206,58,52))
 polygon([(730,96),(868,200),(730,200)], (0,0,0), 46)
 rect(724, 66, 736, 100, (52,64,84)); circle(730, 60, 12, (255,205,90))
-# roof snow/frost rim
-line(600,196,730,104,6,(240,246,252),180)
-
-# foreground vignette corners (subtle)
-for _ in range(0):
-    pass
+line(600,196,730,104,6,(240,246,252),180)          # frost rim
 
 def write_png(path):
     raw = bytearray()

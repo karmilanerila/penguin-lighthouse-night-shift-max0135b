@@ -1,5 +1,7 @@
 # Penguin Lighthouse Night Shift
 
+![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
+
 Procedural Python (stdlib only) illustration: a penguin on the night shift
 polishing the lens of a tiny lighthouse at 3 a.m.
 
