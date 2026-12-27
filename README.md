@@ -2,7 +2,7 @@
 
 ![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
 
-Badge: https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e
+Badge: [make.fun badge](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
 
 Bounty: https://make.fun/c/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e
 
